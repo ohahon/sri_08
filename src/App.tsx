@@ -180,7 +180,7 @@ const Section = ({ children, className = "" }: { children: React.ReactNode, clas
 
 // Interactive Card Stack Component
 function InteractiveCardStack() {
-  const [cards, setCards] = React.useState([1, 2, 3, 4, 5]);
+  const [cards, setCards] = React.useState([1, 2, 3, 4]);
 
   const handleDragEnd = (_event: any, info: any) => {
     // If dragged far enough to the left or right, move the top card to the back
