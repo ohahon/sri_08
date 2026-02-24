@@ -226,7 +226,7 @@ function InteractiveCardStack() {
               }`}
           >
             <img
-              src={`/ca${cardNumber}.jpg`}
+              src={cardNumber === 1 ? `/ca${cardNumber}.jpg` : `/ca${cardNumber}.png`}
               className="w-full h-full object-cover pointer-events-none"
               alt={`Photo Card ${cardNumber}`}
               onError={(e) => { e.currentTarget.style.display = 'none'; }}
